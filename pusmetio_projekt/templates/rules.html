@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static',filename='styles.css') }}">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    {% extends "director.html" %}
+{% block content %}
+    <div class="r">
+        <h1>Rules and how to play the game</h1>
+   <p>  <h2>Game Objective</h2>
+
+CS2 is played between two teams of five players: Terrorists (T) and Counter-Terrorists (CT). Each round has a specific goal depending on the team:
+
+Terrorists must plant and defend a bomb or eliminate all Counter-Terrorists.
+
+Counter-Terrorists must prevent the bomb from being planted, defuse it if it is planted, or eliminate all Terrorists.
+
+A match is divided into rounds, and teams switch sides halfway through the game. The team that wins the most rounds wins the match.
+
+<h2>Basic Controls and Movement</h2>
+
+Players move using the keyboard and aim with the mouse. Accurate movement is essential because shooting while running reduces accuracy. Learning when to walk, crouch, or stop before shooting is a key skill in CS2.
+
+<h2>Weapons and Economy</h2>
+
+At the start of each round, players buy weapons and equipment using in-game money earned from previous rounds. Common items include rifles, pistols, grenades, armor, and defuse kits. Managing money wisely—known as the economy system—is crucial, as poor spending can affect multiple rounds.... Bla Bla Bla
+     </p> 
+       <h2 class="c" href="">But reading is boring just wach </h2>
+        <iframe src="https://www.youtube.com/embed/zuE1ddZzL24" frameborder="0" height="500px" width="700px"></iframe>
+    </div>
+{% endblock %}
+</body>
+</html>

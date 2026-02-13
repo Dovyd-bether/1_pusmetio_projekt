@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home info page</title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static',filename='styles.css') }}">
+</head>
+<body>
+    {% extends "director.html" %}
+{% block content %}
+<h1>Apie projektą {{mistery}} </h1>
+<h2>Sveiki</h2>
+<div class="box">Ačiu jum už apsilankant mano pusmečio projektą apie žaidimą "counter strike 2" dar kitiap žinomas kaip "cs2" arba "cesas".
+    <br> Mano projekte pristatysiu cesa apie jo game play ir taip toliau</div>
+<br><br>
+<img height="300" width="500" class="cool" src="../static/img/chiken.jpg" alt="">
+<h5>Čia real from geimo </h5>
+<h2>Here are a website where you can play whithout downloading <a href="https://www.gs4u.net/en/csgo/">click</a></h2>
+
+{% endblock %}
+</body>
+</html>

@@ -1,0 +1,89 @@
+html, main {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+text-align: center;
+background: #c5a480;
+
+display: flex;
+flex-direction: column;
+font-family:monospace,Arial, Helvetica, sans-serif;
+
+}
+.giga{
+    height: 50px;
+    width: 90px;
+    background-color:  #ccb49b;
+}
+.test{
+    font-size: large;
+    color: black;
+}
+.guess{
+    color: black;
+
+}
+.subs{
+    height: 50px;
+    width: 100px;
+    align-items: center;
+    background-color: #ccb49b;
+}
+.texta{
+    text-align: center;
+    background-color: #ffffff;
+}
+.box{
+font-size: 20px;
+
+}
+.class{height:300px;}
+
+.space{
+    height: 600px;
+}
+
+p{font-size: 19px;}
+
+nav{
+    text-align: center;
+    border-bottom: 2px solid rgb(252, 169, 16);
+    font-size: 19px;
+}
+
+nav a{
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.5);
+    margin: 0 10px;
+    padding: auto;
+
+}
+.i{
+ display: inline;
+ margin: 0.5px;
+}
+nav a:hover{
+    color: rgb(236, 227, 227);
+    text-shadow: 0 5px 4px rgb(0, 0, 0);
+}
+
+nav a.active{
+    color: rgb(255, 255, 255);
+    text-shadow: 0 5px 4px black;
+}
+
+nav a.secret{
+    text-align: right !important; ;
+    color:#b89a7a !important; ;
+    ;
+}
+.r{
+    font-size: 18px;
+}
+
+.clas{background-color: #c09a72;}
+.walk{
+    align-items: left;
+}

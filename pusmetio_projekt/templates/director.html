@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static',filename='styles.css') }}">
+    <meta charset="UTF-8">
+    <meta name="viewport" type="text/css" content="width=device-width, initial-scale=1.0">
+    <title>puslapei</title>
+   
+</head>
+<body >
+<header>
+    <nav>
+        <div>
+        <a href="/" class="{% if active == 'home' %} active {% endif %} ">Apie projekta</a>
+        <a href="/history" class="{% if active == 'history' %} active {% endif %} ">History</a>
+        <a href="/rules" class="{% if active == 'rules' %} active {% endif %} ">Rules of the game</a>
+        <a href="/tips" class="{% if active == 'tips' %} active {% endif %} ">Tips</a>
+        <a href="/gameplay" class="{% if active == 'game' %} active {% endif %} ">Gameplay</a>
+        <a href="/gues" class="{% if active == 'gues' %} active {% endif %} ">Gues game</a>
+        <a href="/secret" class="secret" >dont pres</a>
+        </div>
+    </nav>
+</header>
+<main>
+    {% block content %}
+
+    {% endblock %}
+</main>
+<footer>
+    <div class="class"></div>
+        <div class="clas">  
+        Code Acedemi kids pusmetio projektas
+        <br>
+        By:Me(Dovydas)
+        contact:~~~@gmail.com 
+        </div>
+</footer>
+    
+</body>
+</html>

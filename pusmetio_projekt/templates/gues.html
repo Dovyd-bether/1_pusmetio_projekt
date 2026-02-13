@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+{% extends 'director.html' %}
+    {% block content %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static',filename='styles.css') }}">
+    <title>Document</title>
+</head>
+<body>
+    <p>Gues the number 1-100 </p>
+    <h3>Tries left {{ lives }} </h3>
+
+    
+    <form action="/gues" method="post">
+        <label for="" class="test"></label>
+        <br>
+        <input class="giga" type="number" name="guess" min="1" max="100" required>
+        <br>
+        <br>
+        <button class="subs" type="submit" >submit</button>
+    </form>
+
+    <h2>{{ guesa }}</h2>
+        <h2>Used</h2>
+        {% for i in used %}
+        <h3 class="i" >{{ i }}</h3>
+        {% endfor %}
+    {% endblock %}
+</body>
+</html>
